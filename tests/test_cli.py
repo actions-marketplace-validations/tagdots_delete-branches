@@ -1,5 +1,3 @@
-#!/usr/bin/env python
-
 """
 Purpose: tests
 """
@@ -273,7 +271,7 @@ class TestMainCommand:
                 "--dry-run",
                 "true",
                 "--repo-url",
-                "https://github.com/tagdots-dev/branch-test",
+                "https://github.com/tagdots/delete-branches",
                 "--exclude-branches",
                 "main",
                 "--max-idle-days",
@@ -304,7 +302,7 @@ class TestMainCommand:
                 "--dry-run",
                 "true",
                 "--repo-url",
-                "https://github.com/tagdots-dev/branch-test",
+                "https://github.com/tagdots/delete-branches",
                 "--exclude-branches",
                 "main",
                 "--max-idle-days",
@@ -325,7 +323,7 @@ class TestMainCommand:
                 "--dry-run",
                 "true",
                 "--repo-url",
-                "https://github.com/tagdots-dev/branch-test",
+                "https://github.com/tagdots/delete-branches",
                 "--exclude-branches",
                 "main",
                 "--max-idle-days",
@@ -346,7 +344,7 @@ class TestMainCommand:
                 "--dry-run",
                 "true",
                 "--repo-url",
-                "https://github.com/tagdots-dev/url-not-found",
+                "https://github.com/tagdots/url-not-found",
                 "--exclude-branches",
                 "main",
                 "--max-idle-days",
